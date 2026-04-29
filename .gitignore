@@ -1,0 +1,116 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+*.egg
+
+# Virtual env
+venv/
+.venv/
+backend/venv/
+backend/.venv/
+
+# Environment variables
+.env
+backend/.env
+frontend/.env
+
+# Logs
+*.log
+
+# =========================
+# FastAPI / storage
+# =========================
+backend/storage/uploads/*
+backend/storage/processed/*
+backend/storage/chunks/*
+backend/storage/embeddings/*
+backend/storage/temp/*
+
+# keep folders
+!backend/storage/uploads/.gitkeep
+!backend/storage/processed/.gitkeep
+!backend/storage/chunks/.gitkeep
+!backend/storage/embeddings/.gitkeep
+!backend/storage/temp/.gitkeep
+
+# =========================
+# Node / React
+# =========================
+node_modules/
+frontend/node_modules/
+
+dist/
+build/
+
+# npm logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+# VS Code / IDE
+# =========================
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# misc
+*.sqlite3
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+*.egg
+
+venv/
+.venv/
+backend/venv/
+backend/.venv/
+
+.env
+backend/.env
+frontend/.env
+
+*.log
+
+# =========================
+# Ignore storage completely
+# =========================
+backend/storage/
+
+# =========================
+# Node / React
+# =========================
+node_modules/
+frontend/node_modules/
+
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
